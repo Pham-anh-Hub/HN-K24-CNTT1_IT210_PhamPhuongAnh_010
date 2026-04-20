@@ -107,7 +107,7 @@ public class LaptopController {
         return "redirect:/laptop/list";
     }
 
-    @PostMapping("/search")
+    @GetMapping("/search")
     public String onSearch(
             @RequestParam(name = "keyword") String key,
             Model model
